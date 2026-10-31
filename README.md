@@ -1,4 +1,4 @@
-# realtor-com
+# Realtor.com
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,80 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Realtor.com - Move Inc / News Corp property listings, MLS syndication via ListHub, and agent lead-gen products. No official public developer API.
+Realtor.com is a real estate listings website operated by Move, Inc., a subsidiary of News Corp, headquartered in Santa Clara, California. The platform is the official site of the National Association of REALTORS (NAR) under a long-term operating agreement and is one of the largest U.S. property search portals, serving home buyers, sellers, renters, and real estate professionals. Realtor.com aggregates for-sale, for-rent, and off-market listings sourced primarily from Multiple Listing Services (MLSs) via Move's listings distribution subsidiary ListHub, and surfaces them through consumer web and mobile apps alongside neighborhood, school, mortgage, and market data. The professional side of the business sells lead-generation and marketing products such as Connections Plus, ReadyConnect Concierge, and Market VIP to agents and brokers, while ListHub provides MLS-to-portal syndication, broker reporting, and listing feed management. Adjacent Move properties include Doorsteps, Moving.com, and SeniorHousingNet, and the company publishes a public economic research arm at realtor.com/research that releases monthly housing market reports and downloadable historical datasets. Realtor.com does not publish a first-party public developer API, OpenAPI specification, or SDK; programmatic access to listing data is gated through MLS membership and ListHub's broker/vendor agreements, while the only widely available HTTP APIs branded as Realtor.com are unofficial third-party scrapers hosted on RapidAPI and Apify.
+
+**Areas:** Real Estate · Property Listings · MLS · Housing · Home Search · Rentals · Real Estate Agents · Brokerage · Lead Generation · Listings Syndication · Housing Market Data · News Corp
+
+## Realtor.com on APIs.io
+
+Everything profiled for Realtor.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/realtor-com/](https://apis.io/providers/realtor-com/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Realtor Com Domain Security](https://apis.io/security/realtor-com/realtor-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.realtor.com)
+- [Blog](https://www.realtor.com/news/feed/)
+
+## API Evangelist rating
+
+**Kin Score 3.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 49.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 5.6** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/realtor-com/](https://apis.io/providers/realtor-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Realtor.com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/realtor-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
