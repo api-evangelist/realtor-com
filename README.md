@@ -72,6 +72,10 @@ Realtor.com is a real estate listings website operated by Move, Inc., a subsidia
 
 Everything profiled for Realtor.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/realtor-com/](https://apis.io/providers/realtor-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [ListHub API](https://apis.io/apis/realtor-com/listhub-api/) — MLS and listing data API provided by ListHub, a subsidiary of Move, Inc.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -80,25 +84,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Realtor Com Domain Security](https://apis.io/security/realtor-com/realtor-com-domain-security/)
+- [Realtor.com Domain Security](https://apis.io/security/realtor-com/realtor-com-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.realtor.com)
+- [Documentation](https://developer.listhub.com/)
 - [Blog](https://www.realtor.com/news/feed/)
 
 ## API Evangelist rating
 
-**Kin Score 3.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
@@ -125,8 +130,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.6** — Securities & Market Data
+**Regulatory alignment 0.0** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/realtor-com/](https://apis.io/providers/realtor-com/).
 
