@@ -72,13 +72,37 @@ Realtor.com is a real estate listings website operated by Move, Inc., a subsidia
 
 Everything profiled for Realtor.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/realtor-com/](https://apis.io/providers/realtor-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [ListHub API](https://apis.io/apis/realtor-com/listhub-api/) — MLS and listing data API provided by ListHub, a subsidiary of Move, Inc.
+- [Realtor.com API](https://apis.io/apis/realtor-com/realtor-com-api/) — Realtor.com API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-12); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetOdataNewconstructionNcLhnh2813483Response](https://apis.io/schemas/realtor-com/realtor-com-get-odata-newconstruction-nc-lhnh2813483-response/)
+- [GetOdataNewconstructionResponse](https://apis.io/schemas/realtor-com/realtor-com-get-odata-newconstruction-response/)
+- [GetOdataNewconstructionSyncResponse](https://apis.io/schemas/realtor-com/realtor-com-get-odata-newconstruction-sync-response/)
+- [GetOdataPropertyResponse](https://apis.io/schemas/realtor-com/realtor-com-get-odata-property-response/)
+- [GetOdataPropertyResponse2](https://apis.io/schemas/realtor-com/realtor-com-get-odata-property-response2/)
+- [PostOauth2TokenResponse](https://apis.io/schemas/realtor-com/realtor-com-post-oauth2-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Realtor Com Context](https://apis.io/jsonld/realtor-com/realtor-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Realtor.com API Rules](https://apis.io/rules/realtor-com/realtor-com-rules/)
 
 #### Security (1)
 
